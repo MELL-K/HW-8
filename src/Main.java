@@ -9,7 +9,6 @@ public class Main {
             if ((i - firstFriday) % 7 == 0)
                 System.out.println("Сегодня пятница, " + i + "-е число. Необходимо подготовить отчет");
         }
-
         System.out.println("Задача 2.1");
         int dFull = 42195; // Дистанция на марафоне
         int d = 0; // Пройденая дистанция
