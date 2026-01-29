@@ -9,18 +9,17 @@ public class Main {
             if ((i - firstFriday) % 7 == 0)
                 System.out.println("Сегодня пятница, " + i + "-е число. Необходимо подготовить отчет");
         }
-
         System.out.println("Задача 2.1");
         int dFull = 42195; // Дистанция на марафоне
-        int d = 0; // Пройденая дистанция
+        int d = dFull; // Остаток дистанции
         do {
             System.out.println("Держитесь! Осталось " + d + " метров");
-            d = d + 500;
-        } while (d <= dFull);
+            d = d - 500;
+        } while (d >= 0);
 
         System.out.println("Задача 2.2");
-        for (int i = 0; i <= dFull; i = i + 500) {
-            if (i % 500 == 0)
+        for (int i = 42195; i >= 0; i = i - 500) {
+            if (i > 0)
                 System.out.println("Держитесь! Осталось " + i + " метров");
         }
 
